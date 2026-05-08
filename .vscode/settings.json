@@ -1,0 +1,11 @@
+{
+  "java.project.sourcePaths": [
+    "src/main/java"
+  ],
+  "java.project.outputPath": "build/classes",
+  "java.project.referencedLibraries": [
+    "src/main/webapp/WEB-INF/lib/**/*.jar",
+    "D:/Tomcat/apache-tomcat-9.0.100/lib/**/*.jar"
+  ],
+  "files.encoding": "UTF-8"
+}

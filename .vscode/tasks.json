@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Tomcat: deploy UnknownSpring",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\.vscode\\deploy-to-tomcat.ps1"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Tomcat: start",
+      "type": "shell",
+      "command": "D:\\Tomcat\\apache-tomcat-9.0.100\\bin\\startup.bat",
+      "problemMatcher": []
+    },
+    {
+      "label": "Tomcat: stop",
+      "type": "shell",
+      "command": "D:\\Tomcat\\apache-tomcat-9.0.100\\bin\\shutdown.bat",
+      "problemMatcher": []
+    }
+  ]
+}
